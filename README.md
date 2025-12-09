@@ -1,5 +1,14 @@
-## Hi there 👋
 
+  <center> " ʸᵒᵘ ᵃʳᵉ ˡᵒᵛᵉ ⁱᵗˢᵉˡᶠ! " </center>
+ <p> <center> " he / him they / them " </center></p>
+                     <p> <center> arrowshot / generix </center></p>  
+
+   <p> freely c+h please oomf me up </p>
+
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/86a700a1-800b-4fb9-b18d-ba8b79717fb7" />
+
+
+<p> thank you to whoever wrote that message in my strawpage j gave up half way on the other one 🥹 </p>
 <!--
 **generixal/generixal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
