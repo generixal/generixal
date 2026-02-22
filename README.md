@@ -1,9 +1,9 @@
 
-  <center> " ʸᵒᵘ ᵃʳᵉ ˡᵒᵛᵉ ⁱᵗˢᵉˡᶠ! " </center>
- <p> <center> " he / him they / them " </center></p>
-                     <p> <center> arrowshot / generix </center></p>  
+  <center> "make me a melody," i mutter mousily݁݁ ₃ </center>
+ <p> <center> ꒰ ﹕" he/they " </center></p>
+                     <p> <center>  ⸝⸝ᵍᵉⁿᵉʳⁱᶜ </center></p>  
 
-   <p> freely c+h please oomf me up </p>
+   <p> ꒰ ﹕ always free to interact </p>
 
 <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/86a700a1-800b-4fb9-b18d-ba8b79717fb7" />
 
