@@ -1,5 +1,5 @@
 
-  <center> "make me a melody," i mutter mousily݁݁ ₃ </center>
+  <center> goodbye, d3rlord3; we hardly ever knew you. ₃ </center>
  <p> <center> ꒰ ﹕" he/they " </center></p>
                      <p> <center>  ⸝⸝ᵍᵉⁿᵉʳⁱᶜ </center></p>  
 
