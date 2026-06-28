@@ -1,14 +1,5 @@
 
-  <center> goodbye, d3rlord3; we hardly ever knew you. ₃ </center>
- <p> <center> ꒰ ﹕" he/they " </center></p>
-                     <p> <center>  ⸝⸝ᵍᵉⁿᵉʳⁱᶜ </center></p>  
-
-   <p> ꒰ ﹕ always free to interact </p>
-
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/86a700a1-800b-4fb9-b18d-ba8b79717fb7" />
-
-
-<p> thank you to whoever wrote that message in my strawpage j gave up half way on the other one 🥹 </p>
+<p> Galaxy wouldn't lie, not again-- </p>
 <!--
 **generixal/generixal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
